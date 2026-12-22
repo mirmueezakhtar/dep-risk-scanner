@@ -1,0 +1,11 @@
+{
+  "name": "risky-demo",
+  "version": "1.0.0",
+  "dependencies": {
+    "expres": "^4.19.0",
+    "lodash": "*",
+    "chalk": "5.6.1",
+    "my-helper": "someone/my-helper",
+    "react": "^19.0.0"
+  }
+}
