@@ -1,0 +1,34 @@
+aiobotocore aiofiles aiohappyeyeballs aiohttp aiosignal alembic altair annotated-types anthropic anyio
+apache-airflow appdirs argcomplete arrow asgiref asttokens async-timeout asyncpg attrs authlib
+azure-core azure-identity azure-storage-blob babel backoff bcrypt beautifulsoup4 black bleach blinker bokeh boto3 botocore
+cachetools catboost celery certifi cffi chardet charset-normalizer chromadb click click-plugins cloudpickle colorama coloredlogs
+contourpy coverage cryptography cycler cython dash dask databricks-sdk datasets debugpy decorator defusedxml deprecated
+dill distlib distro django django-cors-headers django-filter django-redis djangorestframework dnspython docker docutils
+docopt duckdb ecdsa elasticsearch email-validator et-xmlfile executing factory-boy faiss-cpu faker fastapi fastjsonschema
+feedparser filelock flake8 flask flask-cors flask-login flask-sqlalchemy flask-wtf fonttools frozenlist fsspec future
+gensim geopandas gevent gitdb gitpython google-api-core google-api-python-client google-auth google-cloud-bigquery
+google-cloud-storage googleapis-common-protos graphql-core greenlet grpcio gunicorn h11 h5py html5lib httpcore
+httplib2 httptools httpx huggingface-hub humanize hypothesis identify idna imageio importlib-metadata iniconfig
+ipykernel ipython ipywidgets isodate isort itsdangerous jedi jellyfish jinja2 jira jmespath joblib jsonpatch jsonpath-ng
+jsonschema jupyter jupyterlab jupyter-client jupyter-core kafka-python keras keyring kiwisolver kombu kubernetes
+langchain langchain-core langchain-openai langgraph lightgbm litellm llama-index llvmlite loguru lxml mako markdown markdown-it-py
+markupsafe marshmallow matplotlib matplotlib-inline mccabe mlflow mock more-itertools moto mpmath msal msgpack
+multidict mypy mypy-extensions mysqlclient mysql-connector-python nbconvert nbformat nest-asyncio networkx nltk
+notebook numba numpy oauthlib ollama onnx onnxruntime openai opencv-python opencv-python-headless openpyxl
+opentelemetry-api opentelemetry-sdk orjson packaging pandas paramiko parso passlib pathspec patsy peewee
+pendulum pexpect pillow pip platformdirs playwright plotly pluggy polars poetry portalocker pre-commit
+prometheus-client prompt-toolkit propcache protobuf psutil psycopg psycopg2 psycopg2-binary pyarrow pyasn1 pyasn1-modules
+pycodestyle pycparser pycryptodome pycryptodomex pydantic pydantic-core pydantic-settings pyflakes pygame pygments
+pyinstaller pyjwt pylint pymongo pymysql pynacl pyodbc pyopenssl pyparsing pypdf pypdf2 pyperclip pyqt5 pyserial
+pyside6 pyspark pytest pytest-asyncio pytest-cov pytest-mock pytest-xdist python-dateutil python-docx
+python-dotenv python-json-logger python-multipart python-pptx python-slugify pytorch-lightning pytz pyyaml pyzmq
+qdrant-client redis referencing regex reportlab requests requests-oauthlib requests-toolbelt rich rpds-py rsa ruff
+s3fs s3transfer safetensors scikit-image scikit-learn scipy scrapy seaborn selenium sentence-transformers sentencepiece
+sentry-sdk setuptools setuptools-scm shapely simplejson six smmap snowflake-connector-python soupsieve spacy
+sphinx sqlalchemy sqlparse starlette statsmodels streamlit structlog sympy tabulate tenacity tensorboard
+tensorflow termcolor threadpoolctl tiktoken tokenizers toml tomli tomlkit toolz torch torchaudio torchvision tornado
+tox tqdm traitlets transformers trino typer types-requests typing-extensions typing-inspect tzdata tzlocal
+ujson ultralytics unidecode uritemplate urllib3 uvicorn uvloop virtualenv wandb watchdog watchfiles wcwidth
+webencodings websocket-client websockets werkzeug wheel wrapt wtforms xgboost xlrd xlsxwriter xmltodict yarl
+yfinance yt-dlp zipp zstandard pwntools scapy impacket shodan volatility3 yara-python sqlmap dateparser
+num2words textblob gradio crewai autogen instructor fastmcp mcp

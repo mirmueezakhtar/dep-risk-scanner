@@ -1,0 +1,30 @@
+accepts acorn ajv ansi-escapes ansi-regex ansi-styles antd archiver argparse async autoprefixer aws-sdk axios
+babel-core babel-eslint babel-jest babel-loader bcrypt bcryptjs bignumber.js bluebird body-parser bootstrap browserslist
+bull bullmq bytes camelcase chai chalk chart.js cheerio chokidar chroma-js classnames cli-table3 clsx
+color-convert color-name colorette colors commander compression concurrently connect content-type
+cookie cookie-parser core-js cors cross-env cross-fetch cross-spawn crypto-js css-loader cypress d3 date-fns dayjs debug
+decimal.js deepmerge depd discord.js dotenv ejs electron electron-builder emoji-regex enquirer esbuild escape-html escape-string-regexp
+eslint eslint-config-airbnb eslint-config-prettier eslint-plugin-import eslint-plugin-jsx-a11y eslint-plugin-prettier
+eslint-plugin-react eslint-plugin-react-hooks eslint-plugin-vue eslint-scope esprima ethers event-stream eventemitter3 execa
+express express-rate-limit express-session express-validator fast-deep-equal fast-glob fast-xml-parser fastify file-loader
+finalhandler firebase firebase-admin follow-redirects form-data formik framer-motion fs-extra glob globals googleapis got
+graceful-fs graphql graphql-tag gulp handlebars helmet highlight.js history hono html-webpack-plugin http-errors
+http-proxy http-proxy-middleware https-proxy-agent husky i18next iconv-lite immer immutable inherits ini inquirer ioredis
+is-number isomorphic-fetch jest jest-environment-jsdom joi jquery js-cookie js-yaml jsdom json5 jsonwebtoken
+karma knex koa leaflet less lint-staged lodash lodash.debounce lodash.merge lodash-es log4js loglevel lottie-web
+lru-cache lucide-react luxon marked material-ui memoize-one merge-stream methods micromatch mime mime-types mini-css-extract-plugin
+minimatch minimist mkdirp mobx mocha moment moment-timezone mongodb mongoose morgan ms multer mustache mysql mysql2
+nanoid nest-cli next next-auth next-themes node-cron node-fetch node-forge node-gyp node-ipc node-sass nodemailer nodemon normalize.css
+npm npm-run-all numeral nuxt object-assign openai ora p-limit parcel passport passport-jwt passport-local path-to-regexp
+pg phaser picocolors pino playwright pm2 postcss postcss-loader preact prettier prisma prompts prop-types
+protobufjs proxy-agent puppeteer qrcode qs query-string ramda react react-bootstrap react-dom react-dropzone
+react-hook-form react-hot-toast react-icons react-is react-native react-query react-redux react-router react-router-dom
+react-scripts react-select react-table react-toastify react-transition-group readable-stream recharts redis redux
+redux-saga redux-thunk regenerator-runtime request reselect resolve rimraf rollup rxjs safe-buffer sanitize-html sass
+sass-loader semver sequelize serve sharp shelljs shx signale sinon slugify socket.io socket.io-client source-map
+source-map-support sqlite3 statuses storybook strip-ansi strip-json-comments stripe style-loader styled-components
+stylelint supertest supports-color svelte swiper swr tailwind-merge tailwindcss tar telegraf terser terser-webpack-plugin three
+through2 tippy.js tmp ts-jest ts-loader ts-node tslib tslint turbo type-fest typeorm typescript ua-parser-js
+underscore undici uglify-js url-loader uuid validator vite vitest vue vue-loader vue-router vuex
+web-vitals web3 webpack webpack-cli webpack-dev-server webpack-merge which winston wrap-ansi ws xlsx xml2js yargs yarn
+yup zod zustand
