@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dep-risk-scanner"
+version = "1.0.0"
+description = "Offline supply-chain risk checks for Python and npm dependency files"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Mir Mueez Akhtar" }]
+requires-python = ">=3.10"
+dependencies = ["tomli>=2; python_version < '3.11'"]
+keywords = ["supply-chain", "typosquatting", "dependencies", "security"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+dep-risk-scanner = "dep_risk_scanner.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/mirmueezakhtar/dep-risk-scanner"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.json", "*.txt", "*.tsv", "*.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
